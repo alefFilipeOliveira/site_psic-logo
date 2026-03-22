@@ -1,0 +1,146 @@
+:root {
+  --verde: #6F7F62;
+  --verde-hover: #5a6950;
+  --branco: #ffffff;
+  --preto: #1a1a1a;
+  --cinza: #f4f4f4;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* FUNDO */
+body {
+  background: var(--cinza);
+  color: var(--preto);
+}
+
+
+/* CONTAINER */
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+
+/* FOTO */
+.profile {
+  margin-bottom: 25px;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 6px solid var(--verde); /* DESTAQUE VERDE */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* TÍTULO */
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+
+/* SUBTÍTULO */
+.subtitle {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+/* WHATSAPP */
+.whatsapp {
+  background: var(--verde);
+  color: white;
+}
+
+.whatsapp:hover {
+  background: var(--verde-hover);
+  transform: translateY(-2px);
+}
+
+
+/* INSTAGRAM */
+.instagram {
+  background: transparent;
+  border: 2px solid var(--verde);
+  color: var(--verde);
+}
+
+.instagram:hover {
+  background: var(--verde);
+  color: white;
+}
+
+
+/* SEÇÕES */
+.about, .services {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  text-align: left;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.about h2, .services h2 {
+  margin-bottom: 10px;
+}
+
+.about p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  background: var(--cinza);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+}
